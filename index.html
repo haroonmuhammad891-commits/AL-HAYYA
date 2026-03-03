@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M.A AL-HAYYA | Elegance in Modesty</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container header-inner">
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle" id="mobile-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- Logo -->
+            <a href="#" class="logo">
+                M.A AL-HAYYA
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-links" id="nav-links">
+                <div class="mobile-close" id="mobile-close">
+                    <i class="fa-solid fa-times"></i>
+                </div>
+                <ul>
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                    <li class="dropdown">
+                        <a href="#categories">Shop By Category <i class="fa-solid fa-chevron-down text-xs ml-1"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Abayas</a></li>
+                            <li><a href="#">Hijabs</a></li>
+                            <li><a href="#">Burqas</a></li>
+                            <li><a href="#">Hajj & Umrah</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">Accessories <i class="fa-solid fa-chevron-down text-xs ml-1"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Jaye Namaz</a></li>
+                            <li><a href="#">Islamic Gifts</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#story">Our Story</a></li>
+                </ul>
+            </nav>
+
+            <!-- User Actions -->
+            <div class="nav-actions">
+                <a href="#" class="action-icon" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+                <a href="#" class="action-icon" aria-label="User Account"><i class="fa-regular fa-user"></i></a>
+                <a href="#" class="action-icon cart-icon" aria-label="Shopping Cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-badge">2</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <!-- Overlay -->
+        <div class="hero-overlay"></div>
+        <div class="container hero-content animate-on-scroll">
+            <h1 class="hero-title">Elegance in Modesty.</h1>
+            <p class="hero-subtitle">Discover our premium collection of Abayas, Hijabs, and Islamic Essentials.</p>
+            <a href="#new-arrivals" class="btn btn-gold">Shop the Collection</a>
+        </div>
+    </section>
+
+    <!-- Featured Categories Section -->
+    <section class="categories section-padding" id="categories">
+        <div class="container">
+            <div class="section-heading animate-on-scroll">
+                <h2>Shop by Category</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="category-grid">
+                <!-- Category 1 -->
+                <a href="#" class="category-card animate-on-scroll delay-1">
+                    <img src="images/royal_abaya_1772563397226.png" alt="Abayas">
+                    <div class="category-info">
+                        <h3>Abayas</h3>
+                    </div>
+                </a>
+                <!-- Category 2 -->
+                <a href="#" class="category-card animate-on-scroll delay-2">
+                    <img src="images/dusty_hijab_1772563423402.png" alt="Hijabs & Stallers">
+                    <div class="category-info">
+                        <h3>Hijabs & Stallers</h3>
+                    </div>
+                </a>
+                <!-- Category 3 -->
+                <a href="#" class="category-card animate-on-scroll delay-3">
+                    <img src="images/hajj_set_1772563501231.png" alt="Hajj & Umrah Variety">
+                    <div class="category-info">
+                        <h3>Hajj & Umrah Variety</h3>
+                    </div>
+                </a>
+                <!-- Category 4 -->
+                <a href="#" class="category-card animate-on-scroll delay-4">
+                    <img src="images/prayer_mat_1772563439463.png" alt="Jaye Namaz">
+                    <div class="category-info">
+                        <h3>Jaye Namaz</h3>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Product Grid -->
+    <section class="new-arrivals section-padding" id="new-arrivals">
+        <div class="container">
+            <div class="section-heading animate-on-scroll">
+                <h2>New Arrivals</h2>
+                <div class="divider"></div>
+                <p>Curated modestly, crafted elegantly.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image-wrap">
+                        <img src="images/royal_abaya_1772563397226.png" alt="Royal Black Butterfly Abaya"
+                            class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Royal Black Butterfly Abaya</a></h3>
+                        <p class="product-price">PKR 6,500</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll delay-1">
+                    <div class="product-image-wrap">
+                        <img src="images/dusty_hijab_1772563423402.png" alt="Premium Chiffon Hijab" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Premium Chiffon Hijab - Dusty Rose</a></h3>
+                        <p class="product-price">PKR 1,200</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll delay-2">
+                    <div class="product-image-wrap">
+                        <img src="images/hajj_set_1772563501231.png" alt="Ladies Comfort Ehram Set" class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Ladies Comfort Ehram Set</a></h3>
+                        <p class="product-price">PKR 3,900</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card animate-on-scroll delay-3">
+                    <div class="product-image-wrap">
+                        <img src="images/modern_burqaa_1772563469373.png" alt="Modern Comfort Burqaa"
+                            class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Modern Comfort Burqaa</a></h3>
+                        <p class="product-price">PKR 4,800</p>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card animate-on-scroll">
+                    <div class="product-image-wrap">
+                        <img src="images/silk_staller_1772563487906.png" alt="Patterned Silk Staller"
+                            class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Patterned Silk Staller</a></h3>
+                        <p class="product-price">PKR 1,500</p>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card animate-on-scroll delay-1">
+                    <div class="product-image-wrap">
+                        <img src="images/prayer_mat_1772563439463.png" alt="Velvet Embroidered Jaye Namaz"
+                            class="product-img">
+                        <div class="product-actions">
+                            <button class="action-btn" aria-label="Add to Wishlist"><i
+                                    class="fa-regular fa-heart"></i></button>
+                        </div>
+                        <div class="add-to-cart-wrapper">
+                            <button class="btn btn-add-cart">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="product-details">
+                        <div class="rating">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                class="fa-regular fa-star"></i>
+                        </div>
+                        <h3 class="product-title"><a href="#">Velvet Embroidered Jaye Namaz</a></h3>
+                        <p class="product-price">PKR 2,500</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section class="story-section" id="story">
+        <div class="container story-inner">
+            <div class="story-image animate-on-scroll">
+                <img src="images/brand_essence_1772563522847.png" alt="The M.A AL-HAYYA Essence">
+            </div>
+            <div class="story-content animate-on-scroll delay-1">
+                <h2>The M.A AL-HAYYA Essence.</h2>
+                <div class="divider left"></div>
+                <p>We believe modesty is an art. Our collections are crafted with love and dedication to provide every
+                    woman with the elegance she deserves, keeping Islamic values at the heart of our designs. Each piece
+                    reflects our commitment to premium quality, tradition, and timeless beauty.</p>
+                <a href="#" class="btn btn-outline-emerald">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="testimonials section-padding bg-cream">
+        <div class="container">
+            <div class="section-heading animate-on-scroll">
+                <h2>What Our Customers Say</h2>
+                <div class="divider"></div>
+            </div>
+
+            <div class="testimonial-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card animate-on-scroll">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="review-text">"The quality of the Abaya is amazing! It’s exactly as shown in the picture.
+                        The fabric feels so luxurious. Will definitely buy again."</p>
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Ayesha+K.&background=d4af37&color=fff&size=150"
+                                alt="Ayesha K.">
+                        </div>
+                        <div>
+                            <h4>Ayesha K.</h4>
+                            <div class="rating text-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card animate-on-scroll delay-1">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="review-text">"I ordered the Hajj essentials pack and it was perfectly comprehensive. The
+                        Ehram was incredibly comfortable and breathable."</p>
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Fatima+R.&background=d4af37&color=fff&size=150"
+                                alt="Fatima R.">
+                        </div>
+                        <div>
+                            <h4>Fatima R.</h4>
+                            <div class="rating text-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card animate-on-scroll delay-2">
+                    <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                    <p class="review-text">"Their premium chiffon hijabs are my absolute favorite. The drape is elegant
+                        and the color palette is so sophisticated. Highly recommend!"</p>
+                    <div class="customer-info">
+                        <div class="avatar">
+                            <img src="https://ui-avatars.com/api/?name=Zahra+M.&background=d4af37&color=fff&size=150"
+                                alt="Zahra M.">
+                        </div>
+                        <div>
+                            <h4>Zahra M.</h4>
+                            <div class="rating text-gold text-xs">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section section-padding">
+        <div class="container-fluid">
+            <div class="section-heading animate-on-scroll">
+                <h2>@M.A_ALHAYYA</h2>
+                <p>Join our community. Share your #MAALHAYYA style.</p>
+            </div>
+
+            <div class="insta-grid">
+                <a href="#" class="insta-item animate-on-scroll delay-1"><img
+                        src="images/brand_essence_1772563522847.png" alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+                <a href="#" class="insta-item animate-on-scroll delay-2"><img src="images/dusty_hijab_1772563423402.png"
+                        alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+                <a href="#" class="insta-item animate-on-scroll delay-3"><img src="images/royal_abaya_1772563397226.png"
+                        alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+                <a href="#" class="insta-item animate-on-scroll delay-4"><img
+                        src="images/modern_burqaa_1772563469373.png" alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+                <a href="#" class="insta-item animate-on-scroll delay-5"><img
+                        src="images/silk_staller_1772563487906.png" alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+                <a href="#" class="insta-item animate-on-scroll delay-6"><img src="images/hero_abaya_1772563370643.png"
+                        alt="Instagram">
+                    <div class="insta-overlay"><i class="fa-brands fa-instagram"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <h3 class="footer-logo">M.A AL-HAYYA</h3>
+                    <p class="footer-desc">Crafting elegance and embracing modesty. Your premium destination for Abayas,
+                        Hijabs, and Islamic Essentials.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Shop by Category</a></li>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col newsletter-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-gold">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 M.A AL-HAYYA. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
